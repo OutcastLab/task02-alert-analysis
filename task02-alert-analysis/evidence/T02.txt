@@ -1,0 +1,7 @@
+Test: T02
+Case: Empty input (header only)
+Expected: ([], 0)
+Observed: ([], 0)
+Result: PASS
+--- raw output ---
+0 groups, 0 exceptions, no crash

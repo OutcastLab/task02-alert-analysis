@@ -1,0 +1,9 @@
+Test: T05
+Case: Invalid severity (critical), not counted
+Expected: ([], [('SYN-T05-01', 'invalid_severity')])
+Observed: ([], [('SYN-T05-01', 'invalid_severity')])
+Result: PASS
+--- raw output ---
+line_number,alert_id,raw_row,reasons
+2,SYN-T05-01,"SYN-T05-01,2026-01-01T08:00:00Z,LAB-02,policy_denied,critical,lab-service",invalid_severity
+

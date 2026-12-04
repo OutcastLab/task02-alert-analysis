@@ -1,0 +1,9 @@
+Test: T04
+Case: Duplicate alert_id (second row flagged)
+Expected: ([('2026-01-01T08:00:00Z', 'LAB-01', 1)], [(3, 'duplicate_alert_id')])
+Observed: ([('2026-01-01T08:00:00Z', 'LAB-01', 1)], [(3, 'duplicate_alert_id')])
+Result: PASS
+--- raw output ---
+line_number,alert_id,raw_row,reasons
+3,SYN-T04-01,"SYN-T04-01,2026-01-01T08:30:00Z,LAB-01,login_failed,high,lab-gateway",duplicate_alert_id
+

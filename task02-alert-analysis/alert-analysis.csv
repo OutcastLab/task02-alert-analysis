@@ -1,0 +1,17 @@
+window_start,window_end,asset_id,asset_name,alert_count,high,medium,low,max_severity,event_types,sources,alert_ids
+2026-01-01T08:00:00Z,2026-01-01T12:00:00Z,LAB-01,Lab Workstation 01,1,0,1,0,medium,health_check,lab-endpoint,ALERT-0003
+2026-01-01T08:00:00Z,2026-01-01T12:00:00Z,LAB-02,Lab Server 02,1,0,1,0,medium,login_failed,lab-gateway,ALERT-0004
+2026-01-01T08:00:00Z,2026-01-01T12:00:00Z,LAB-03,Lab Gateway 03,2,0,2,0,medium,health_check; policy_denied,lab-endpoint,ALERT-0001; ALERT-0002
+2026-01-01T12:00:00Z,2026-01-01T16:00:00Z,LAB-01,Lab Workstation 01,1,0,0,1,low,health_check,lab-service,ALERT-0007
+2026-01-01T12:00:00Z,2026-01-01T16:00:00Z,LAB-02,Lab Server 02,1,0,0,1,low,policy_denied,lab-service,ALERT-0005
+2026-01-01T12:00:00Z,2026-01-01T16:00:00Z,LAB-03,Lab Gateway 03,2,0,2,0,medium,health_check; login_failed,lab-gateway; lab-service,ALERT-0006; ALERT-0008
+2026-01-01T16:00:00Z,2026-01-01T20:00:00Z,LAB-01,Lab Workstation 01,2,1,0,1,high,health_check,lab-endpoint; lab-service,ALERT-0009; ALERT-0011
+2026-01-01T16:00:00Z,2026-01-01T20:00:00Z,LAB-02,Lab Server 02,1,0,0,1,low,health_check,lab-service,ALERT-0012
+2026-01-01T16:00:00Z,2026-01-01T20:00:00Z,LAB-03,Lab Gateway 03,1,0,1,0,medium,login_failed,lab-service,ALERT-0010
+2026-01-01T20:00:00Z,2026-01-02T00:00:00Z,LAB-01,Lab Workstation 01,1,1,0,0,high,login_failed,lab-gateway,ALERT-0014
+2026-01-01T20:00:00Z,2026-01-02T00:00:00Z,LAB-02,Lab Server 02,3,1,0,2,high,login_failed; policy_denied,lab-endpoint,ALERT-0013; ALERT-0015; ALERT-0016
+2026-01-02T00:00:00Z,2026-01-02T04:00:00Z,LAB-01,Lab Workstation 01,2,0,1,1,medium,health_check; login_failed,lab-gateway; lab-service,ALERT-0017; ALERT-0020
+2026-01-02T00:00:00Z,2026-01-02T04:00:00Z,LAB-03,Lab Gateway 03,2,1,1,0,high,login_failed; policy_denied,lab-endpoint; lab-service,ALERT-0018; ALERT-0019
+2026-01-02T04:00:00Z,2026-01-02T08:00:00Z,LAB-01,Lab Workstation 01,2,1,0,1,high,health_check; policy_denied,lab-endpoint; lab-gateway,ALERT-0021; ALERT-0023
+2026-01-02T04:00:00Z,2026-01-02T08:00:00Z,LAB-02,Lab Server 02,1,1,0,0,high,policy_denied,lab-gateway,ALERT-0024
+2026-01-02T04:00:00Z,2026-01-02T08:00:00Z,LAB-03,Lab Gateway 03,1,0,1,0,medium,health_check,lab-service,ALERT-0022

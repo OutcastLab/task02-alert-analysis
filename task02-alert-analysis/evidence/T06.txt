@@ -1,0 +1,9 @@
+Test: T06
+Case: Invalid timestamp (not ISO 8601 UTC), not counted
+Expected: ([], [('SYN-T06-01', 'invalid_timestamp')])
+Observed: ([], [('SYN-T06-01', 'invalid_timestamp')])
+Result: PASS
+--- raw output ---
+line_number,alert_id,raw_row,reasons
+2,SYN-T06-01,"SYN-T06-01,2026-01-01 08:00,LAB-03,health_check,low,lab-endpoint",invalid_timestamp
+

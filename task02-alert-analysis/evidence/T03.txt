@@ -1,0 +1,10 @@
+Test: T03
+Case: Constraint violation (out-of-scope asset LAB-99, blank asset)
+Expected: ([('2026-01-01T08:00:00Z', 'LAB-01', 1)], [('SYN-T03-02', 'asset_out_of_scope'), ('SYN-T03-03', 'empty_field:asset')])
+Observed: ([('2026-01-01T08:00:00Z', 'LAB-01', 1)], [('SYN-T03-02', 'asset_out_of_scope'), ('SYN-T03-03', 'empty_field:asset')])
+Result: PASS
+--- raw output ---
+line_number,alert_id,raw_row,reasons
+3,SYN-T03-02,"SYN-T03-02,2026-01-01T09:00:00Z,LAB-99,health_check,low,lab-endpoint",asset_out_of_scope
+4,SYN-T03-03,"SYN-T03-03,2026-01-01T10:00:00Z,,health_check,low,lab-endpoint",empty_field:asset
+
